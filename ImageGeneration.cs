@@ -1,4 +1,5 @@
-﻿using Skovokh_Translator.SelfContained;
+﻿
+using Skovokh_Translator.SelfContained;
 using System;
 using System.Collections.Generic;
 using System.IO;

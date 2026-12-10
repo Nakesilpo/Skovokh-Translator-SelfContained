@@ -1,7 +1,7 @@
 // Auto-generated from result.bake
 using System.Collections.Generic;
 
-namespace X.SelfContained
+namespace Skovokh_Translator.SelfContained
 {
     public static class BakedImages
     {
