@@ -74,7 +74,7 @@ def generate_csharp(entries: list[dict]) -> str:
         "// Auto-generated from result.bake",
         "using System.Collections.Generic;",
         "",
-        "namespace X.SelfContained",
+        "namespace Skovokh_Translator.SelfContained",
         "{",
         "    public static class BakedImages",
         "    {",
